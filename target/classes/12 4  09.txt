@@ -1,0 +1,10 @@
+src\main\resources\12 4  09.txt
+Check in date :12 4  09
+ room no:
+phone:
+ name :sakib
+date of birth:male
+ check out date:12 5 09
+ Nationality:
+Room type :
+Status: paid

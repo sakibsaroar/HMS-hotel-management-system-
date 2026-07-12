@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="580.0" style="-fx-background-color: black;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tempcon.hms2.Menu">
+   <children>
+      <Button layoutX="40.0" layoutY="267.0" mnemonicParsing="false" onAction="#Logout" prefHeight="25.0" prefWidth="75.0" text="Logout" />
+      <Button layoutX="40.0" layoutY="141.0" mnemonicParsing="false" onAction="#guestlist" prefHeight="25.0" prefWidth="75.0" text="Guest list" />
+      <Button layoutX="39.0" layoutY="206.0" mnemonicParsing="false" onAction="#staff" prefHeight="25.0" prefWidth="75.0" text="Rooms" />
+      <Button layoutX="40.0" layoutY="82.0" mnemonicParsing="false" onAction="#book" text="Book room" />
+      <ImageView fitHeight="325.0" fitWidth="439.0" layoutX="139.0" layoutY="43.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/gifanime_keio.gif" />
+         </image></ImageView>
+   </children>
+</AnchorPane>

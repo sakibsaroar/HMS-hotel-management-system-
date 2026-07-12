@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="409.0" prefWidth="534.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tempcon.hms2.FXMLController">
+    <children>
+        <Button fx:id="button" layoutX="244.0" layoutY="333.0" onAction="#handleButtonAction" prefHeight="17.0" prefWidth="59.0" text="log in" />
+        <Label fx:id="label" layoutX="126" layoutY="120" minHeight="16" minWidth="69" />
+      <ImageView fitHeight="153.0" fitWidth="175.0" layoutX="172.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/download.png" />
+         </image></ImageView>
+      <PasswordField fx:id="password" layoutX="135.0" layoutY="256.0" prefHeight="25.0" prefWidth="253.0" />
+      <Label layoutX="43.0" layoutY="253.0" prefHeight="25.0" prefWidth="77.0" text="password" />
+      <Label fx:id="label" alignment="CENTER" layoutX="134.0" layoutY="370.0" prefHeight="25.0" prefWidth="298.0" />
+      <TextField fx:id="username" layoutX="134.0" layoutY="189.0" prefHeight="25.0" prefWidth="253.0" />
+      <Label fx:id="label1" layoutX="43.0" layoutY="186.0" prefHeight="25.0" prefWidth="59.0" text="Username" />
+    </children>
+</AnchorPane>

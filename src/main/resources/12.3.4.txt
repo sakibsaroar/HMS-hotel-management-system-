@@ -1,0 +1,10 @@
+src\main\resources\12.3.4.txt
+Check in date :12.3.4
+ room no:23
+phone:092
+ name :abil
+date of birth:sex
+ check out date:23.4.12
+ Nationality:bangla
+Room type :ac
+Status: paid

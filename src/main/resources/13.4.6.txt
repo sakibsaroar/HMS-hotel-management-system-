@@ -1,0 +1,10 @@
+src\main\resources\13.4.6.txt
+Check in date :13.4.6
+room no:123
+phone:09876
+name :sakib 
+date of birth:male
+check out date:12.3
+Nationality:chandu
+Room type :ac
+Status: paid

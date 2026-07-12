@@ -1,0 +1,8 @@
+Check in date :
+ name :
+ Nationality:
+ phone  :
+room no   :
+ Room type :Ac
+check out date :
+Status
